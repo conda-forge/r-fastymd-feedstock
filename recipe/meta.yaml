@@ -3,7 +3,7 @@
 
 package:
   name: r-fastymd
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 740da0f1341f27b9e32eb0ba26476f727413348da78ca66347b4eb3b0deef628
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
